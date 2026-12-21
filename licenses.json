@@ -1,27 +1,37 @@
 {
  "signed": {
   "format": 1,
-  "serial": 11,
-  "issued": "2026-11-24T08:08:53+00:00",
+  "serial": 12,
+  "issued": "2026-12-21T14:36:26+00:00",
   "entries": {
    "e05dd43246a64c72ccdb59d81cb930cc": {
-    "until": "2026-12-30",
+    "until": "2027-01-29",
     "state": "active",
-    "ai": "s1.rB4GZFAJ-Em-v4sN8roidzdbXJhKdH6YQrDUw6-y9acQrgdWf3WfdpyUf7h-UIAUW9xmOoaFl3XTTy5GPAF6MAjcieabe9BHomsua5qIcmWxEEKnQ3PMgzkesAu8syGdbNafc5dfZ5pGie6f4xqglK5uFosBkAyxs_PCWOO6RsGYYChjBi7sKwBVejNXkpByfHid0EgcIB-X0BhafexQTbKbW-LTrg"
+    "ai": "s1.lL1B4nXTbI_hjldo0a1kveL9Zx584UcdHPViyGM8vB657_R5ZE8BOqfXVy1NbdxMdgqixHWqOJGXK1W2KDUFsUIDZyY-slnxJSFajDO4wKPJpLJxbi6TR6f_kcbfsU-SVWSKjDqMxqn5C0IhN2d0PcrTetITBzVsP8KU5CKpltRH8Tjv1RnX3enWEhfb4OPhMPLXWjEVlml0wuRD5JZ8K3XTmw63Mg"
    },
    "fe1af041e2087e36d4ef60be0a7f2358": {
-    "until": "2026-12-20",
+    "until": "2027-02-18",
     "state": "active",
-    "ai": "s1.tKCONaeDxuWkfA8y2Qm3W1MIloxS6nIHD0_RZ3AAO_rj5SoFGI23xk7kr3PU_k9hzgNX_X0OoYHL_8pVh79-MI5Sih9Cd3JBXa1_5p_XlbJyS28nFmSkt9YYf6BzOFIS0aTeZpOel1Bg9P358psQYHhROtE5jxzray_jZ133T0xdHEz74_BJ3w_ycXKwDip8jBfvVVs09OcohjA62t3urSlU-uhvDg"
+    "ai": "s1.zyuzqmJcY29fKoJFPDkcX8damRm0hAsy4eTbvrjLXWvqM0Er7CRfaGgWkSdAFcK1EfqTgGxo-0Fw-I7JuKUD7k3prW0KXEcBniuCDFb9EvErpzGDlmJdDHYUJZmCOUjdp3AV14cbR1ePuZ-8Tn2fXXPfCCYw_ztg0Us5MNqoDaSiebSAzSgZWcZn2yDHLV9mWSF-svKkcf8F4ZPHfNi29qZwTK60KA"
    },
    "e620a66a084a0c7ce3762d4f8908e5af": {
-    "until": "2026-12-24",
+    "until": "2027-01-23",
     "state": "active",
-    "ai": "s1.O71bFTIbmAVj8qHYc1p7xChNj2eDfBZ11_2h2m1xxp2Jl6DXb6mK_wsDyn34VVy6ng2rk5F843bDTYy5JUzv4qGx4TjbjhyTdJ4YWOdHZg5EVJ6miic4irNiBFH95cRaHBs7NiaYpC0hcHnrRcOH3zbRvW1-w1u_FhgqbV76NEoAj0XKPA42P86b2DPDZpm6cGJwGOYAvvskuPoYYM_CT-rXg3Zmdw"
+    "ai": "s1.BFHyfBG9dvzAP3MT7wqIDYfQKCeveT-v377kULS6kpMOrGD1I48xQGemfla6iYqMZaDnOY8dL6SQN2QNJDQ1he9wGQ702CwdnLyUh3Ffnbq8I0Wj6EQ-zHCDGxZKTHI_mNWMCfUo2qvTZI44BR2znxl5tCiimtU_1BIDyAnKmkaY8shnUa6icPhWsSc3UN-f8N1ORrfSpFPXh_nV1XRfvffRU7Zm5A"
+   },
+   "69f91cb3de6e5589ffe715645000bbfe": {
+    "until": "2027-03-21",
+    "state": "active",
+    "ai": "s1.IKVPjcS6ZvjUjBpwCi_a9j8FYwO9r4ieNqZaDtCf7hrTGDkkZzrfNiXJlsXTSYziqAsF8b2BxNMcC-iLR5SML-p0HC72HA0EfnBaQuhZKJihmPRV4rgW7XjzkY2v9SwADSMC8o34U8v1Qz-U584cQKj-ysxO3rt2pAq9czUTdkhKtLHkd1xVUSYyhzuo8-LZpvX8OFa5TsNZhJCAT__uch3c-0IURw"
+   },
+   "8bcf8ef63b6e622d71303d028e07d878": {
+    "until": "2027-03-21",
+    "state": "active",
+    "ai": "s1.Y6SfOlRpK8JQLgLfpVBHvU1HBekWO16QyCxmRtokf2DVk298K3OTYOnkLuaPC5yWXBQQcbVsx5XSCFonh-byDMwqkOwK-ScQEtPbbs1uPEJZAphnC9CWy7rUzArTPaQ1iJf3A3ErcinL-sbBQ2bwhaXMQ9XpAQwD4I99_im9-qKGPJJDs-o5M7J-bULYWA3YpGt802y28dl5PVZAoxxpkpU3UFR8sg"
    }
   },
   "kind": "licenses"
  },
  "key": "k1",
- "sig": "dd9MemOgklGAGo3LyFiaKQIMaGeoFqvaetq+9mFzt+Ah62f2AdgvVdPKG4hATv9rMqWKQ71UNnzA/4dbxu1yAg=="
+ "sig": "Dv4wUO2WURcDt64OfElbOq0ZcnSnN78F0uDdl8iUcOaLYGz0XGcG6VdXZwTgEcpQ+7wtDprQs2rGtp1+vI+LDg=="
 }
