@@ -1,37 +1,42 @@
 {
  "signed": {
   "format": 1,
-  "serial": 14,
-  "issued": "2026-12-26T14:48:10+00:00",
+  "serial": 15,
+  "issued": "2026-12-26T20:34:57+00:00",
   "entries": {
    "e05dd43246a64c72ccdb59d81cb930cc": {
     "until": "2027-02-28",
     "state": "active",
-    "ai": "s1.I90eJysEhdF8JMB75s8mJF-a-F7o1oEaICuuEX6maDGR7JDysd8rzF3HZ54bdsr_9t2LEH8aC1b6CVzR5vJALcwtx4vOv-XNxwSHrKcC0DW_tW7nXOXMONkVKCPM6bCQ9dtRiCeiLwXZIxYNPgONoHPj1LTPrmbUFa4lqJq3Q3H_plrnjRhtgvRe_KZCLZRw7EUwUbfjPkkp0N8qbq7wseykUy731g"
+    "ai": "s1.5WrM6tOY6OOTTIpMm_C_KEIRWeGvaOIBLHbtXTVXWbPNUGuogEZe-r1oIzlmHJ5D1GoQawW9GwTS9uZCuB5jLVRIIYRzSAm5iXGuH7OJ56_dRLColYyzy8mWx-h-Me2AeimW4ARBDFcoZU2ah22K4ZujMVMdRB6wfZCUX6aQuIlc77qvIRIdPPS_Uen9H72e-KLX8SWCXv6_GQN3CAueceW00lIBdQ"
    },
    "fe1af041e2087e36d4ef60be0a7f2358": {
     "until": "2027-02-18",
     "state": "active",
-    "ai": "s1.FY0ylgwfJ8T-Ar7gufXnJK1y4UrDdpytYLcKO5CQ-MmPwjJzaf9rdnG1FaUqIgaO4-VUN_aStZJRZynaR5eyT4AOUxAk9yHL4b6PUH36otaaMxZvApzYpuVsB9cd-QPPKtJDo15GjCSTml06imld3GPFoki0lKp56chNggp_TKHk6i3Yh81fRM5CSI9IDt4L2K8oGakk8f1HPKMP66M2KFwzyP7eyQ"
+    "ai": "s1.hAmr56FxQ5Wa2MNV2kRXZTqump59t1_dSICZcohhQEVjMPk4tXiP-Q1c1geMvAmGg9wkqTC_k93qB4wWF8gr7CyZdEiRtciVzXQy7QxAE-XkbPSLPiqmWEuKCHFwABwVQBcSJsWWBWawRjX79T0h4tEWdlmJerfRIpb5SnvZy5_iRIdKbH8ddGSs1JMdnCOenBbETuBEvhxv42LvQDhwLEMknusyJg"
    },
    "e620a66a084a0c7ce3762d4f8908e5af": {
     "until": "2027-02-22",
     "state": "active",
-    "ai": "s1.OaQyyGyBw1IVRm7C14FI-qxZJ35coYxgJNp0v9yC2Q7YsQ-0ghATlj0dlTsQSKqA_pvSd89IQi5gVrbfXCXMeaTwOqHVv6PgKg8xx7r1NRSe5cI-ZDVk5hS8LofntNG8gCXeMV1nk_RQYh-DsqRuojUovuk_QQb6z7h8Rg4PSaLMgm8EfHXL3EEA7OGnE7eq7h9irEKaiQVHrE-3FltaUxEDTexmsA"
+    "ai": "s1.BRf-yp1NIWq5gWNj7uUtWN4RH8hFsAYn9O3NWewCn72j7TJtviifGNaLh51DdUpy6bISCDJKgAx0us0qfOt496qA-TEIr1qEBIxfCJKduP0fBenkYJznj327Ob0yhO3ffMs7SrawSyUhdg4Y_OMu-pB4n6GqNXZwb_WvC1Z_1urM2uR3ge9lWWwJAj0uGHub66Vx3l1mhKvVUgcFExom8py5Op6Dbg"
    },
    "69f91cb3de6e5589ffe715645000bbfe": {
     "until": "2027-03-21",
     "state": "active",
-    "ai": "s1.hFOcBAy1unV-w-rqReuLO-7MgOkyTQS9Y5l6pYc3QeHCZiD5OnPSfvzsBnRxsIcTjwg8iXVuhKt-6iMcdlIFplQEmFmSL-_HrIfUILihCIlem8tzEX2VT8Q3aQQ8EPo5OnIDcdsvWQ9XI2hdTffHpsweJvENXOb50O9toyHhh3_B_a3Vnlftvhd3MI_PuoW3qyrV9P5FP6gMpJFZFe7uqKfrbS6psA"
+    "ai": "s1.4VRvTQxXtmGE-YLD49WYoVWvw6-8E43p2XKjcCATjEyVZiOI7vzYwH276OS59rifeqna0SEdwdS-CRnRHTmscxWPlYxiv-ACiEdoS1nR3TFAdhdrazFPB4uxhdwGqJCNK-9zrBkq82t00zHM4UnmS-Hz1t2If34ftY4Vo5_dIXYygzWzPt0cYQYbueWeeXZiF8_B8Nn6hkhc44jmGHtzqNlOtEdTCg"
    },
    "8bcf8ef63b6e622d71303d028e07d878": {
     "until": "2027-03-21",
     "state": "active",
-    "ai": "s1.PjrS-S0DrPn2E7gvuJDo1Jg14bjZGfkLG0CY-9VgAGus1J3ctbLhxpBBJibMkGCdXTs755Xcm0jRiHmO4mvNI1byyPjkfw6hUHC4FuUOLsVkOTd64IrvsDKj6EJVN1JanUBR-K1al7pwzSHj-8zm9v3PtQ0OsGBOwhErGQy76Xv1itFag21a7ssHQh3VciC6hU0p-3qcMjlMNJb7NksH-LwNZXcymQ"
+    "ai": "s1.8L5CEVlHxDBydNlmfY0R7FfCGPIsgUCWOWNQuIdIvV_R3pAzruKHw3l_QirxxdESxg8IJ9XCxJqtY4jM8ONNYBvWP4kQAxXsBM3aO_WwBIDAQWwz4qiFlMWcXVkFbeVsfIEX7SsjA5S2sSa72qOLReiTZtfcCx_E67ge-Twc6DEL-ps3gz90Lsk2PrKIAn7F7lihuiU4AiTpw5w7U-fi8tYfvURTUQ"
+   },
+   "572f3affc3dc3f78598e1838a68bbdad": {
+    "until": "2027-12-27",
+    "state": "active",
+    "ai": "s1.3HG5lXwGA_6EGGcAu_8O92qHa0n6TDCmalJnLLWFcZhW_x4evGi-JSD7vpLrEKBzydEUhuJR2G_fbOgku24eN7iNVXE0J8nhd6ODjm2HVrhDUxp2rx0Z7ZL8IPFrmyvio-8HJwTr1AxnZLuxJdWIgSjBcs1tJmuLNvHHbC7Ma58nXWI_YRxj64LkmiRCm11QRipkcRnNjqsW3se5o4IYIp3fbg-ULw"
    }
   },
   "kind": "licenses"
  },
  "key": "k1",
- "sig": "DKgvVThCIzbUTtWdz7Yvh7Q/ekyHIqsw0RCNZeIN+Mv1KTfSq9dGdAzd4y6h+ZQAhuF3FyDWomc4lIps1FZWCg=="
+ "sig": "PoAKw9FA74+oKCpj9Z06wjX+Z2jlP+zYizWorpQEl19UayejZmg4Nv3mm0+Rx/1zLFQWI7ONiH9tgnd/DSsbAw=="
 }
